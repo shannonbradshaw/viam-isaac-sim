@@ -1,46 +1,46 @@
 {
-  "module_id": "viam-labs:isaac-sim",
-  "visibility": "public",
-  "url": "https://github.com/viam-modules/viam-isaac-sim",
-  "description": "Control and simulate robots in NVIDIA Isaac Sim through Viam",
+  "module_id": "shannon:isaac-sim-linkbase",
+  "visibility": "private",
+  "url": "https://github.com/shannonbradshaw/viam-isaac-sim",
+  "description": "Private test build of viam-labs:isaac-sim: upstream main at 1643680 plus the fix that makes the arm that loads a USD robot with joint_names report against its base link (fork commit 3e6b7ea, proposed upstream as viam-modules/viam-isaac-sim#70). Models are the same as upstream, in the shannon namespace. Not for general use.",
   "models": [
     {
-      "model": "viam-labs:isaac-sim:world",
+      "model": "shannon:isaac-sim:world",
       "api": "rdk:component:generic",
       "short_description": "Boots and manages the Isaac Sim world/stage"
     },
     {
-      "model": "viam-labs:isaac-sim:arm",
+      "model": "shannon:isaac-sim:arm",
       "api": "rdk:component:arm",
       "short_description": "A simulated arm (UR, Franka, or any articulation USD)"
     },
     {
-      "model": "viam-labs:isaac-sim:camera",
+      "model": "shannon:isaac-sim:camera",
       "api": "rdk:component:camera",
       "short_description": "A simulated RGB or RGB-D camera in the Isaac Sim stage"
     },
     {
-      "model": "viam-labs:isaac-sim:lidar",
+      "model": "shannon:isaac-sim:lidar",
       "api": "rdk:component:camera",
       "short_description": "A simulated RTX lidar (RPLidar, Ouster) serving point clouds"
     },
     {
-      "model": "viam-labs:isaac-sim:gripper",
+      "model": "shannon:isaac-sim:gripper",
       "api": "rdk:component:gripper",
       "short_description": "A simulated UR-mounted Robotiq 2F-85 gripper"
     },
     {
-      "model": "viam-labs:isaac-sim:base",
+      "model": "shannon:isaac-sim:base",
       "api": "rdk:component:base",
       "short_description": "A simulated differential-drive base"
     },
     {
-      "model": "viam-labs:isaac-sim:motor",
+      "model": "shannon:isaac-sim:motor",
       "api": "rdk:component:motor",
       "short_description": "A thruster that pushes a simulated rigid body (e.g. a floating prop)"
     },
     {
-      "model": "viam-labs:isaac-sim:movement_sensor",
+      "model": "shannon:isaac-sim:movement_sensor",
       "api": "rdk:component:movement_sensor",
       "short_description": "GPS, IMU and compass readings from a simulated rigid body"
     }
